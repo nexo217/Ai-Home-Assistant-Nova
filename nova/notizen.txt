@@ -1,0 +1,19 @@
+projekt struktur: 
+nova/
+│
+├── main.py
+├── config.py
+├── tts.py
+├── gpt.py
+├── wakeword.py
+├── audio_recording.py
+├── stt.py
+└── sounds.py (für feedback)
+└── logger.py
+└── intent_system.py (nicht genutzt)
+└── command_parser.py
+└── command_executor.py
+└── skills
+    └── lights.py
+    └── timer.py
+    └── weather.py

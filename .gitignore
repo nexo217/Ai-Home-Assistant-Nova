@@ -1,0 +1,4 @@
+.env
+input.wav
+/nova/__pycache__
+/venv
